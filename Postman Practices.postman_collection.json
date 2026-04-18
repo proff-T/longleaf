@@ -1,0 +1,31 @@
+{
+  "info": {
+    "_postman_id": "48f0cfa4-a035-4204-8808-e63180abbf57",
+    "name": "Postman Practices",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "54117529",
+    "_collection_link": "https://go.postman.co/collection/54117529-48f0cfa4-a035-4204-8808-e63180abbf57?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Get users",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://jsonplaceholder.typicode.com/users",
+          "protocol": "https",
+          "host": [
+            "jsonplaceholder",
+            "typicode",
+            "com"
+          ],
+          "path": [
+            "users"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
